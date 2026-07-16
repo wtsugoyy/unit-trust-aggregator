@@ -1,0 +1,16 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Generated workbook + extraction logs
+output/
+_debug_coords.py
+
+# Third-party fund factsheets are not redistributed here — drop your own PDFs in.
+factsheets/*.pdf
